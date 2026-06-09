@@ -14,4 +14,13 @@ public class Circle {
     public double getPerimeter() {
         return 2 * Math.PI * radius;
     }
+
+    // НОВЫЙ МЕТОД для версии 1.1.0
+    public double getDiameter() {
+        return 2 * radius;
+    }
+
+    public double getRadius() {
+        return radius;
+    }
 }
